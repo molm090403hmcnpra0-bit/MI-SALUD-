@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MI SALUD NATURAL</title>
+<link rel="stylesheet" href="cambio.CSS">    
+<div id="fecha">
+</div> <div de id="hora">
+</div> <script src="fecha.js"></script>    
+
+
+
+
+<div id="INICIO" >
+
+
+</div>
+
+
+
+
+<nav class="navbar-moderna">
+    <div class="contenedor-menu">
+        <a href="#INICIO" class="btn-menu">INFORMACIÓN</a>
+        <a href="#GALERIA" class="btn-menu">GALERÍA</a>
+       
+        <a href="#INFO A" class="btn-menu">INFORMACIÓN ADICIONAL</a>
+    </div>
+</nav>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+
+    
+    
+  
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="container">
+
+<div class="toggle"></div>
+</div>
+
+<script src="toggle.js"></script>
+
+<script src="ocultar.js"></script>
+
+<style>
+    
+    #welcome-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(255, 255, 255, 0.95); 
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999; 
+        transition: opacity 1s ease; 
+    }
+
+  
+    .welcome-text {
+        font-family: 'Arial', sans-serif;
+        font-size: 4rem;
+        color: #4CAF50; 
+        letter-spacing: 5px;
+        animation: pulse 2s infinite; 
+    }
+
+    
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.05); }
+        100% { transform: scale(1); }
+    }
+
+    .fade-out {
+        opacity: 0;
+        pointer-events: none; 
+    }
+</style>
+
+
+
+<style>
+    .flex-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 20px;
+    }
+
+.GENERAL{
+color: red;
+margin-left: 550px;
+ background-color: white;
+        border: 1px solid #c8e6c9;
+        border-radius: 8px;
+        width: 250px;
+        padding: 15px;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        font-family: sans-serif;
+
+
+}
+
+    .tarjeta-planta {
+        background-color: white;
+        border: 1px solid #c8e6c9;
+        border-radius: 8px;
+        width: 250px;
+        padding: 15px;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        font-family: sans-serif;
+    }
+
+    .tarjeta-planta h3 { color: #2e7d32; }
+
+    .boton-ver {
+MARGIN-TOP: 10PX;
+        background-color: #43a047;
+        color: white;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+p{
+font-size: 15px;
+text-align: center;
+font-family: poppins;
+}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+  </head>
+
+<body>
+
+<a href="BOTON.html">
+    <button class="rgb">
+BÓTON A OTRA PÁGINA
+</button>
+</a>
+
+
+
+
+
+<div id="welcome-overlay">
+    <h1 class="welcome-text">BIENVENIDO</h1>
+</div>
+
+<script>
+ 
+    window.onload = function() {
+        const overlay = document.getElementById('welcome-overlay');
+        
+        setTimeout(() => {
+            overlay.classList.add('fade-out'); 
+            
+            setTimeout(() => {
+                overlay.remove();
+            }, 1000); 
+            
+        }, 3000); 
+    };
+</script>
+
+
+
+
+
+
+
+
+
+
+   <div class="slide-text">
+<h2>CUIDA TU:   </h2>
+<div class="salud"> 
+<ul>
+<li>VIDA </li>
+<li>SALUD </li>
+<li>CUERPO </li>
+</ul>
+</div>
+
+</div>
+
+<div class="flex-container">
+
+    <div class="tarjeta-planta">
+        <h3>MANZANILLA</h3>
+        <p>ADVERTENCIA: GENERALMENTE SEGURA. SE PUEDE USAR EN NIÑOS PEQUEÑOS EN DOSIS MUY BAJAS (CONSULTAR PEDIATRA). EVITAR SI EXISTE ALERGIA AL POLEN OA LAS MARGARITAS.</p>
+        <button class="boton-ver" onclick="mostrar('MANZANILLA', 'Tomar en infusión tibia después de las comidas.')">VER USO</button>
+    </div>
+
+    <div class="tarjeta-planta">
+        <h3>ALOE VERA</h3>
+        <p>ADVERTENCIA: USO EXTERNO SEGURO. PARA CONSUMO ORAL, NO SE RECOMIENDA EN MENORES DE 12 AÑOS NI EN MUJERES EMBARAZADAS SIN SUPERVISIÓN MÉDICA POR SU EFECTO LAXANTE.</p>
+        <button class="boton-ver" onclick="mostrar('ALOE VERA', 'Aplicar el gel transparente directamente sobre la zona afectada.')">VER USO</button>
+    </div>
+
+    <div class="tarjeta-planta">
+        <h3>MUITLE</h3>
+        <p>ADVERTENCIA: NO SE RECOMIENDA SU USO EN NIÑOS MENORES DE 5 AÑOS NI DURANTE EL EMBARAZO. NO CONSUMIR POR TIEMPOS PROLONGADOS SIN DESCANSOS.</p>
+        <button class="boton-ver" onclick="mostrar('MUITLE', 'Hervir las hojas y tallos hasta que el agua cambie a color rojizo.')">VER USO</button>
+    </div>
+
+    <div class="tarjeta-planta">
+        <h3>LAUREL</h3>
+        <p>ADVERTENCIA: NO ADMINISTRAR A NIÑOS MENORES DE 6 AÑOS. SU CONSUMO EXCESIVO PUEDE CAUSAR NÁUSEAS O IRRITACIÓN GÁSTRICA.</p>
+        <button class="boton-ver" onclick="mostrar('LAUREL', 'Agregar 2 o 3 hojas a guisos o preparar en té suave.')">VER USO</button>
+    </div>
+
+
+    <p></p>
+    <div class="tarjeta-planta">
+        <h3>ORÉGANO</h3>
+        <p>ADVERTENCIA: EL TÉ ES SEGURO EN NIÑOS MAYORES DE 6 AÑOS EN DOSIS PEQUEÑAS. EL ACEITE CONCENTRADO ESTÁ PROHIBIDO EN MENORES Y MUJERES EMBARAZADAS.</p>
+        <button class="boton-ver" onclick="mostrar('ORÉGANO', 'Preparar en infusión o usar aceite de orégano diluido.')">VER USO</button>
+    </div>
+
+    <div class="tarjeta-planta">
+        <h3>HOJAS DE GUAYABA</h3>
+        <p>ADVERTENCIA: SE PUEDE USAR EN NIÑOS MAYORES DE 2 AÑOS PARA LA DIARREA, PERO SI LOS SÍNTOMAS PERSISTEN MÁS DE 24 HORAS, SE DEBE ACUDIR AL MÉDICO.</p>
+        <button class="boton-ver" onclick="mostrar('HOJAS DE GUAYABA', 'Hervir 4 hojas en una taza de agua por 5 minutos.')">VER USO</button>
+    </div>
+
+    <div class="tarjeta-planta">
+        <h3>PEREJIL</h3>
+        <p>ADVERTENCIA: SEGURO COMO CONDIMENTO. EN INFUSIÓN CONCENTRADA, NO USAR EN NIÑOS NI EN PERSONAS CON INSUFICIENCIA RENAL O EMBARAZO. </p>
+        <button class="boton-ver" onclick="mostrar('PEREJIL', 'Consumir fresco en ensaladas o en jugos verdes por la mañana.')">VER USO</button>
+    </div>
+
+    <div class="tarjeta-planta">
+        <h3>COLA DE CABALLO</h3>
+        <p>ADVERTENCIA: USO EXCLUSIVO PARA ADULTOS. PROHIBIDO EN NIÑOS, EMBARAZADAS Y PERSONAS CON PROBLEMAS CARDÍACOS O RENALES POR SU ALTO EFECTO DIURÉTICO.</p>
+        <button class="boton-ver" onclick="mostrar('COLA DE CABALLO', 'Hervir la planta seca y tomar como agua de uso durante el día.')">VER USO</button>
+    </div>
+
+</div>
+
+<div class="GENERAL">
+        <h3>AVISO GENERAL</h3>
+        <p>RECUERDA: ESTA INFORMACIÓN ES EDUCATIVA. ANTES DE ADMINISTRAR CUALQUIER REMEDIO NATURAL A UN NIÑO O PERSONA EN TRATAMIENTO, DEBE CONSULTAR SIEMPRE A UN MÉDICO PROFESIONAL.</p>
+
+    </div>
+
+
+
+
+
+
+
+
+
+<script>
+    function mostrar(nombre, detalle) {
+        alert("PLANTA: " + nombre + "\nINFO: " + detalle);
+    }
+</script>
+
+
+<style>
+.h67{
+padding: 20px;
+color: red;
+font-size: 40px;
+text-align: center;
+font-family: poppins;
+padding: 20px;
+
+
+}
+
+</style>
+
+<div id="GALERIA" >
+
+<h1 class="h67"> 🌿IMÁGENES DE LAS PLANTAS🌿</h1>
+
+<section>
+<img src="IMG_20251211muitle_111123.jpg">
+<img src="IMG_20251211elote_111441.jpg">
+<img src="IMG_20251211oregano_111333.jpg">
+<img src="IMG_20251211savila_111022.jpg">
+
+</section>
+
+
+</div>
+
+
+<div id="LINK">
+<h1 class="h67">¿TE GUSTARÍA SABER MAS SOBRE LAS PLANTAS? </h1>
+<a href="https://psicologiaymente.com/salud/plantas-medicinales">
+<button class="btn-1">
+<span>BÓTON INFORMACIÓN</span>
+</button>
+
+</a>
+
+</div>
+
+<style>
+/*boton info*/
+.btn-1{
+margin-left: 530px;
+border: 0;
+background-image: linear-gradient(
+150deg,
+#9500FF,
+#09F,
+#00DDFF);
+border-radius: 8px;
+color:#fff;
+display: flex;
+font-size: 18px;
+padding: 4px;
+cursor: pointer;
+transition: .3s;
+}
+
+button span{
+text-decoration: none;
+background-color: #111;
+padding: 16px 24px;
+border-radius: 6px;
+transition: .3s;
+}
+
+button:hover span{
+background: none;
+}
+ button:active{
+transform: scale(0.9);
+}
+
+</style>
+
+
+
+
+
+
+
+
+
+
+<div id="INFO A" >
+
+    <h1 class="j">INFORMACIÓN ADICIONAL</h1>
+    
+    <h1 class="jj">HAZ CLICK</h1>
+    <div class="pantalla">
+        <div class="botones">
+            <button class="button-s" onclick="alerta('Manzanilla', 'Matricaria chamomilla, Se da principalmente en climas templados. En México, es común verla en zonas del centro del país (Estado de México, Puebla, Hidalgo) tanto en cultivos como en forma silvestre en orillas de caminos.')">Manzanilla</button>
+            <button class="button-s" onclick="alerta('Aloe barbadensisSe desarrolla mejor en zonas áridas y semiáridas porque no requiere mucha agua. Es muy común en el norte de México y en zonas costeras.', '.')">Aloe Vera</button>
+            <button class="button-s" onclick="alerta('Perejil :Petroselinum crispum,: Es una planta muy adaptable que se cultiva en huertos familiares y zonas agrícolas de todo el país, prefiriendo suelos húmedos y climas no muy extremos', '.')">Perejil</button>
+            <button class="button-s" onclick="alerta('Muitle:Petroselinum crispum,Es una planta nativa de México que crece en regiones de selva baja y climas tropicales o subtropicales, desde el centro hasta el sur del país (Morelos, Veracruz, Oaxaca).', '.')">Muitle</button>
+            <button class="button-s" onclick="alerta('Laurel:Laurus nobilis,Aunque es originario del Mediterráneo, se ha adaptado muy bien a los jardines y zonas montañosas de México con clima templado-húmedo. ', '.')">Laurel</button>
+            <button class="button-s" onclick="alerta('Orégano:Origanum vulgare', '.')">Orégano</button>
+            <button class="button-s" onclick="alerta('Hoja Guayaba:Psidium,Prefiere climas cálidos y suelos secos. En México, el orégano silvestre es abundante en zonas del norte y noreste (como Coahuila y Chihuahua).', '.')">Hoja de Guayaba</button>
+            <button class="button-s" onclick="alerta('Cola Caballo:Equisetum arvense L,Crece de forma natural en zonas con mucha humedad, cerca de ríos, lagos o arroyos, principalmente en regiones templadas y montañosas. ', '.')">Cola de Caballo</button>
+        </div>
+
+        <div class="info-centrada">
+            
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="pla.js"></script>
+
+
+<div>
+
+
+  
+</body>
+</html>

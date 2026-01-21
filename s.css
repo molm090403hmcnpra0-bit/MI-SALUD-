@@ -1,0 +1,268 @@
+body{
+background: #0F2027;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #2C5364, #203A43, #0F2027);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #2C5364, #203A43, #0F2027); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+;}
+
+
+.h22{
+color: black;
+padding: 15px;
+}
+
+
+.h2{
+font-size:25px;
+font-style:arial;
+}
+.img{
+text-aling: ;
+border-radius: 30%;
+display: block;
+    margin-left: auto;
+    margin-right: auto;
+width:30%;
+ height: 20%;
+}
+
+table, tr, th  {
+margin-left: 130px;
+border: 1px solid purple;
+border-collapse: collapse;
+margin-top: 100px;
+}
+
+ th {
+font-family:sans-serif;
+padding: 10px;
+text-align: center;
+}
+
+tr::before {
+            content: "";
+            position: absolute;
+            bottom: -2px;      
+            left: 50%;         /* Empieza en el centro */
+            width: 0;          /* Sin ancho inicial */
+            height: 2px;       /* Grosor de la línea */
+            background-color: #2e7d32; /* Verde medicinal */
+            transition: all 0.4s ease; /* Animación suave */
+            transform: translateX(-50%); /* Asegura que crezca hacia ambos lados */
+        }
+
+        /* Al pasar el ratón por la fila */
+        tr:hover {
+            color: purple;    /* moradp*/
+            background-color: #FFDBE9;
+        }
+
+        tr:hover::before {
+            width: 100%;       /* La línea se expande a todo lo ancho */
+        }
+
+
+
+
+ 
+.h11 {
+color:  blue;
+font-family: verdana;
+padding: 15px;
+}
+
+.h33{
+font-family:arial;
+padding: 10px;
+text-align: center;
+}
+
+.h111{
+color:  blue;
+font-family: verdana;
+}
+
+.h222{
+font-family:arial;
+padding: 10px;
+}
+
+img{
+border-radius:10px;
+}
+
+video{
+padding: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*text 3d*/
+*{
+margin:0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.contenedor{
+text-align: center;
+}
+
+.contenedor .cont-texto{
+display: inline-block;
+margin: 70px auto;
+
+}
+
+.contenedor .cont-texto .texto{
+color: rgb(10,180,137);
+text-align: center;
+font-size: 30px;
+transfrom: perspective(200px) rotate(10deg);
+letter-spacing: .1em;
+user-select: none;
+transition: all .4s ease;
+text-shadow: 0 -1px 0 #fff,
+             0 1px 0 #004d40,
+             0 2px 0 #004838,
+             0 3px 0 #004639,
+             0 4px 0 #004336, 
+              0 5px 0 #004134,
+0 6px 0 #003f34,
+0 7px 0 #003d30,
+0 8px 0 #003a2d,
+0 9px 0 #00382b,
+0 10px 0 #003528,
+0 11px 0 #003225,
+0 12px 0 #002f22,
+0 13px 0 #002b1e,
+0 14px 0 #00281c,
+0 15px 0 #001f13;
+}
+
+
+.contenedor .cont-texto .texto:hover{
+transition: all .4s ease;
+text-shadow: 0 0px 0 #000;
+transform: translate(0px, 15px)
+           perpective(200px)
+           rotateX(10deg);
+letter-spacing: .12em;
+
+}
+
+/*boton verde*/
+.btn{
+margin-left: 490px;
+position:relative;
+padding: 20px 20px;
+text-decoration: none;
+color:BLACK;
+letter-spacing: 5px;
+font-family:bold;
+font-size: 20px;
+border-radius: 8px;
+}
+
+.btn{
+overflow: hidden;
+border: 4px solid blue;
+z-index: 1;
+}
+
+.btn::before{
+content:"";
+position: absolute;
+width: 100%;
+height: 200%;
+left:0;
+top: -200%;
+background-color: background: #11998e;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #38ef7d, #11998e);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #38ef7d, #11998e); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+;
+border-radius: 50%;
+transition: all 0.9s ease;
+z-index: -1;
+}
+
+.btn:hover::before{
+top: 0;
+border-radius: 0%;
+}
+
+.btn:active{
+transform: scale(0.9);
+}
+
+
+/*boton otra pagina*/
+
+
+.rgb {
+margin-left: 37%;
+    padding: 15px 35px;
+    font-size: 18px;
+    font-weight: bold;
+    color: purple;
+    background: white;
+    border: 5px solid #4b0082; 
+    border-radius: 8px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: color 0.5s; 
+    z-index: 1;
+    outline: none;
+    text-transform: uppercase;
+}
+
+
+.rgb::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%; /* Empieza fuera del botón a la izquierda */
+    width: 100%;
+    height: 100%;
+    /* Degradado de Morado a Azul */
+    background: linear-gradient(90deg, #4b0082, #000080);
+    transition: left 0.5s; /* Velocidad del llenado */
+    z-index: -1; /* Se mueve detrás del texto */
+}
+
+
+.rgb:hover {
+    color: white; /* El texto cambia a blanco para que se lea bien */
+}
+
+.rgb:hover::before {
+    left: 0; /* El color se desliza hacia adentro */
+}
+
+
+.rgb:active {
+    transform: scale(0.95);
+}
+
+
+
+
+
